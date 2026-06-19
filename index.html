@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sweetpalms Bakeshop — Milton, ON</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,sans-serif;background:#000;color:#fff;overflow-x:hidden}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+.hero{height:100vh;display:flex;align-items:center;justify:center;text-align:center;position:relative;overflow:hidden}
+.hero-bg{position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);opacity:0.15;animation:fadeBG 8s ease-in-out infinite}
+@keyframes fadeBG{0%,100%{opacity:0.15}50%{opacity:0.25}}
+.hero-content{z-index:2;animation:slideUp 1.2s cubic-bezier(0.16,1,0.3,1)}
+@keyframes slideUp{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:translateY(0)}}
+h1{font-size:5rem;font-weight:700;letter-spacing:-0.02em;line-height:1.1;margin-bottom:20px}
+.subtitle{font-size:1.5rem;color:#aaa;margin-bottom:40px;font-weight:400}
+.rating-badge{display:inline-flex;align-items:center;background:#fff1;border:1px solid #fff2;padding:12px 24px;border-radius:50px;margin-bottom:30px;animation:scaleIn 0.8s cubic-bezier(0.16,1,0.3,1) 0.2s both}
+@keyframes scaleIn{from{opacity:0;transform:scale(0.8)}to{opacity:1;transform:scale(1)}}
+.rating-num{font-size:2rem;font-weight:700;color:#fff;margin-right:10px}
+.rating-stars{color:#ffd700;font-size:1.5rem;margin-right:10px}
+.rating-count{color:#aaa;font-size:1rem}
+.btn{display:inline-block;background:#fff;color:#000;padding:18px 40px;border-radius:50px;font-size:1.1rem;font-weight:600;text-decoration:none;transition:all 0.4s cubic-bezier(0.16,1,0.3,1);animation:slideUp 1.2s cubic-bezier(0.16,1,0.3,1) 0.4s both}
+.btn:hover{transform:scale(1.05);box-shadow:0 10px 40px rgba(255,255,255,0.3)}
+.section{padding:120px 0;position:relative}
+.section-title{font-size:3rem;font-weight:700;margin-bottom:30px;text-align:center}
+.section-text{font-size:1.2rem;color:#aaa;text-align:center;max-width:700px;margin:0 auto;line-height:1.6}
+.info-card{background:#fff5;border:1px solid #fff10;padding:40px;border-radius:20px;margin:40px auto;max-width:800px;animation:slideUp 1s cubic-bezier(0.16,1,0.3,1)}
+.info-item{display:flex;align-items:center;margin-bottom:20px;padding:20px;background:#fff2;border-radius:10px}
+.info-icon{width:50px;height:50px;background:#667eea;border-radius:10px;display:flex;align-items:center;justify:center;margin-right:20px;font-size:1.5rem}
+.info-label{color:#aaa;font-size:0.9rem;margin-bottom:5px}
+.info-value{font-size:1.2rem;font-weight:600}
+footer{padding:60px 0;text-align:center;border-top:1px solid #fff10;margin-top:120px}
+footer p{color:#aaa;font-size:0.9rem}
+</style>
+</head>
+<body>
+<div class="hero">
+<div class="hero-bg"></div>
+<div class="container">
+<div class="hero-content">
+<h1>Sweetpalms Bakeshop</h1>
+<div class="rating-badge">
+<span class="rating-num">5.0</span>
+<span class="rating-stars">★★★★★</span>
+<span class="rating-count">61 reviews</span>
+</div>
+<p class="subtitle">Bakery in Milton, Ontario</p>
+<a href="https://www.google.com/maps/search/Sweetpalms+Bakeshop+Milton" class="btn">View on Google Maps</a>
+</div>
+</div>
+</div>
+
+<div class="section">
+<div class="container">
+<h2 class="section-title">What We Offer</h2>
+<p class="section-text">From buttery pastries to gourmet cakes, every bite is made with care, attention, and a whole lot of love. Crave it, love it, savor it.</p>
+<div class="info-card">
+<div class="info-item">
+<div class="info-icon">📍</div>
+<div>
+<div class="info-label">Address</div>
+<div class="info-value">25 Commercial St, Milton, ON</div>
+</div>
+</div>
+<div class="info-item">
+<div class="info-icon">🏷️</div>
+<div>
+<div class="info-label">Category</div>
+<div class="info-value">Bakery</div>
+</div>
+</div>
+<div class="info-item">
+<div class="info-icon">⭐</div>
+<div>
+<div class="info-label">Rating</div>
+<div class="info-value">5.0 out of 5 stars (61 reviews)</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<footer>
+<div class="container">
+<p>Sweetpalms Bakeshop — Milton, Ontario • No website available</p>
+</div>
+</footer>
+</body>
+</html>
